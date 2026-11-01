@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en" data-palette="ink">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chá Dào — The Way of Tea · Lim Jia Jun</title>
+  <meta name="description" content="Case study: Chá Dào, a five-page website that guides visitors through Chinese tea — designed by Lim Jia Jun.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23c8f135'/%3E%3C/svg%3E">
+  <script>
+    // Runs before first paint: enables JS-only styles.
+    document.documentElement.classList.add('js');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap">
+  <!-- Chá Dào's own typefaces, used in the type specimen -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=EB+Garamond&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&text=%E8%8C%B6%E9%81%93%E4%B8%80%E6%9C%9F%E4%BC%9A&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ Navigation ============ -->
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="index.html" aria-label="Lim Jia Jun, home"><em>Jjun</em>.</a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <a class="btn btn--small nav__cta" href="files/Resume-LimJiaJun.pdf" download>Resume <span aria-hidden="true">↓</span></a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <div class="menu" id="menu" inert>
+    <nav class="menu__links" aria-label="Mobile">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="files/Resume-LimJiaJun.pdf" download>Resume</a>
+    </nav>
+    <div class="menu__foot">
+      <a href="mailto:limjj-wm24@student.tarc.edu.my">limjj-wm24@student.tarc.edu.my</a>
+      <span>Kuala Lumpur, Malaysia</span>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ============ Intro ============ -->
+    <section class="cs-hero" id="top">
+      <div class="wrap">
+        <a class="cs-back" href="index.html#work" data-intro><span aria-hidden="true">←</span> All work</a>
+        <p class="eyebrow" data-intro>Case study · 02</p>
+        <h1 class="cs-title">
+          <span class="line"><span class="line__inner">Chá Dào</span></span>
+          <span class="line"><span class="line__inner"><em>The Way of Tea</em></span></span>
+        </h1>
+        <dl class="facts cs-meta" data-intro>
+          <div><dt>Project</dt><dd>Personal project</dd></div>
+          <div><dt>Focus</dt><dd>Web design</dd></div>
+          <div><dt>Tool</dt><dd>Figma</dd></div>
+          <div><dt>Scope</dt><dd>5 pages · 12 tea overlays</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <div class="cs-media">
+      <figure class="cs-frame cs-frame--video" data-frame>
+        <!-- JS plays this when it scrolls into view; without JS (or with reduced motion) it keeps its controls -->
+        <video class="cs-video" src="tea/cha-dao-promo-web.mp4" muted loop playsinline preload="metadata" controls data-autoplay
+               aria-label="Chá Dào promo: the homepage, tea collection, a tea detail overlay and the steeping timer"></video>
+      </figure>
+    </div>
+
+    <!-- ============ Overview ============ -->
+    <section class="cs-section">
+      <div class="cs-section__inner">
+        <h2 class="cs-label" data-reveal><span>01</span>Overview</h2>
+        <div class="cs-body" data-reveal>
+          <p>Chá Dào guides visitors through Chinese tea: six tea families, twelve celebrated teas, how to brew them, and five thousand years of history. The goal was to make a traditional subject feel calm, refined and easy to explore on screen.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Challenge ============ -->
+    <section class="cs-section">
+      <div class="cs-section__inner">
+        <h2 class="cs-label" data-reveal><span>02</span>The Challenge</h2>
+        <div class="cs-body" data-reveal>
+          <p>Tea is widely loved, but few people know where a tea comes from or how to brew it well. Most tea information online is dense and text-heavy. I wanted the experience to reflect tea itself: unhurried, tactile and considered.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Design direction ============ -->
+    <section class="cs-section">
+      <div class="cs-section__inner">
+        <h2 class="cs-label" data-reveal><span>03</span>Design Direction</h2>
+        <div class="cs-body">
+          <dl class="cs-defs" data-reveal>
+            <div><dt>Visual language</dt><dd>Rice-paper neutrals, ink typography and brush calligraphy, with generous white space for a quiet reading rhythm.</dd></div>
+            <div><dt>Colour</dt><dd>Tea green (primary), gold and clay (secondary), and seal red as a single accent.</dd></div>
+            <div><dt>Typography</dt><dd>Cormorant Garamond for headings, EB Garamond for body text, and Chinese calligraphy as decorative accents.</dd></div>
+            <div><dt>Layout</dt><dd>A 12-column grid at 1440px, with 120px margins and a 36px gutter.</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="cs-wide">
+        <ul class="swatches" aria-label="Colour palette" data-reveal>
+          <li style="--c: #5b7553"><span class="swatch"></span><b>Tea green</b><small>Primary · #5B7553</small></li>
+          <li style="--c: #b8955a"><span class="swatch"></span><b>Gold</b><small>Secondary · #B8955A</small></li>
+          <li style="--c: #9c6b4e"><span class="swatch"></span><b>Clay</b><small>Secondary · #9C6B4E</small></li>
+          <li style="--c: #a83a2c"><span class="swatch"></span><b>Seal red</b><small>Accent · #A83A2C</small></li>
+          <li style="--c: #f5f0e6"><span class="swatch"></span><b>Rice paper</b><small>Background · #F5F0E6</small></li>
+          <li style="--c: #2b2b28"><span class="swatch"></span><b>Ink</b><small>Text · #2B2B28</small></li>
+        </ul>
+
+        <div class="specimen" data-reveal>
+          <div class="specimen__item">
+            <p class="specimen__sample specimen__sample--display">The quiet art of tea</p>
+            <p class="specimen__name">Cormorant Garamond · Headings</p>
+          </div>
+          <div class="specimen__item">
+            <p class="specimen__sample specimen__sample--body">From misty mountain gardens to the warmth of a small clay pot.</p>
+            <p class="specimen__name">EB Garamond · Body text</p>
+          </div>
+          <div class="specimen__item">
+            <p class="specimen__sample specimen__sample--brush" lang="zh"><span>茶道</span> <span>一期一会</span></p>
+            <p class="specimen__name">Brush calligraphy · Decorative accents</p>
+          </div>
+        </div>
+
+        <figure class="grid-demo" data-reveal>
+          <div class="grid-demo__frame" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <figcaption>1440px frame · 12 columns · 120px margins · 36px gutter</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ Information architecture ============ -->
+    <section class="cs-section">
+      <div class="cs-section__inner">
+        <h2 class="cs-label" data-reveal><span>04</span>Information Architecture</h2>
+        <div class="cs-body" data-reveal>
+          <p>Five pages, each with a clear purpose:</p>
+          <ol class="ia-flow">
+            <li><b>Home</b><small>Introduction</small></li>
+            <li><b>Teas</b><small>Explore</small></li>
+            <li><b>Brewing</b><small>Learn by doing</small></li>
+            <li><b>History</b><small>Context</small></li>
+            <li><b>Contact</b></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="cs-wide">
+        <ul class="pages" aria-label="All five pages">
+          <li><figure class="shot shot--page" data-frame data-scroll-shot><img src="images/cha-dao/page-home.jpg" alt="Full Home page" width="600" height="2268" loading="lazy"></figure><span>Home</span></li>
+          <li><figure class="shot shot--page" data-frame data-scroll-shot><img src="images/cha-dao/page-teas.jpg" alt="Full Teas page" width="600" height="1530" loading="lazy"></figure><span>Teas</span></li>
+          <li><figure class="shot shot--page" data-frame data-scroll-shot><img src="images/cha-dao/page-brewing.jpg" alt="Full Brewing page" width="600" height="1714" loading="lazy"></figure><span>Brewing</span></li>
+          <li><figure class="shot shot--page" data-frame data-scroll-shot><img src="images/cha-dao/page-history.jpg" alt="Full History page" width="600" height="2286" loading="lazy"></figure><span>History</span></li>
+          <li><figure class="shot shot--page" data-frame data-scroll-shot><img src="images/cha-dao/page-contact.jpg" alt="Full Contact page" width="600" height="762" loading="lazy"></figure><span>Contact</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Key features ============ -->
+    <section class="cs-section">
+      <div class="cs-section__inner">
+        <h2 class="cs-label" data-reveal><span>05</span>Key Features</h2>
+        <div class="cs-body"></div>
+      </div>
+
+      <article class="feature">
+        <div class="feature__text" data-reveal>
+          <h3 class="feature__title">Filterable tea collection</h3>
+          <p>12 teas grouped by family. Each card opens a detail view with origin, tasting notes and brewing parameters.</p>
+        </div>
+        <div class="feature__media feature__media--pair">
+          <figure>
+            <div class="shot" data-frame><img src="images/cha-dao/collection.jpg" alt="Teas page: filter pills by tea family above a grid of tea cards" width="1248" height="1410" loading="lazy"></div>
+            <figcaption>Filter by family</figcaption>
+          </figure>
+          <figure>
+            <div class="shot" data-frame><img src="images/cha-dao/detail.jpg" alt="Longjing detail view with origin, tasting notes and brewing parameters" width="1440" height="900" loading="lazy"></div>
+            <figcaption>Tea detail view</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article class="feature">
+        <div class="feature__text" data-reveal>
+          <h3 class="feature__title">Interactive steeping timer</h3>
+          <p>Pick a tea and the timer sets the right temperature and time. As it counts down, the cup gradually takes on that tea’s colour.</p>
+        </div>
+        <div class="feature__media">
+          <figure>
+            <div class="shot" data-frame><img src="images/cha-dao/timer.jpg" alt="Steeping timer: six tea families, water temperature, steeping time and a cup filling with oolong colour" width="1440" height="954" loading="lazy"></div>
+          </figure>
+          <ul class="liquor" aria-label="Cup colours for each tea family">
+            <li style="--c: #c8c46a">Green</li>
+            <li style="--c: #e3d29b">White</li>
+            <li style="--c: #d8b94c">Yellow</li>
+            <li style="--c: #cf8f34">Oolong</li>
+            <li style="--c: #9b3a1a">Black</li>
+            <li style="--c: #4b2010">Pu-erh</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="feature">
+        <div class="feature__text" data-reveal>
+          <h3 class="feature__title">History timeline</h3>
+          <p>An alternating timeline that makes five thousand years easy to scan.</p>
+        </div>
+        <div class="feature__media">
+          <figure class="shot shot--tall" data-frame data-scroll-shot>
+            <img src="images/cha-dao/timeline.jpg" alt="History page: an alternating timeline starting with the legend of Shennong" width="1140" height="1560" loading="lazy">
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ Design system ============ -->
+    <section class="cs-section">
+      <div class="cs-section__inner">
+        <h2 class="cs-label" data-reveal><span>06</span>Design System</h2>
+        <div class="cs-body" data-reveal>
+          <p>I built a token-based system in Figma:</p>
+          <ul class="cs-bullets">
+            <li>semantic colour and radius variables</li>
+            <li>25 text styles</li>
+            <li>20+ reusable components with hover states</li>
+          </ul>
+          <p>This kept the design and the code consistent.</p>
+        </div>
+      </div>
+
+      <div class="cs-wide system">
+        <figure>
+          <div class="shot shot--doc" data-frame data-scroll-shot><img src="images/cha-dao/tokens-colour.jpg" alt="Figma colour variables: primary, secondary, accent, background, text, border, overlay and tea liquor colours" width="1440" height="2010" loading="lazy"></div>
+          <figcaption>Colour variables</figcaption>
+        </figure>
+        <figure>
+          <div class="shot shot--doc" data-frame data-scroll-shot><img src="images/cha-dao/tokens-type.jpg" alt="Figma text styles from Display/Hero down to Body/Large" width="1440" height="1640" loading="lazy"></div>
+          <figcaption>Text styles</figcaption>
+        </figure>
+        <figure class="system__wide">
+          <div class="shot" data-frame><img src="images/cha-dao/tea-card.jpg" alt="Tea Card component in its default and hover states" width="850" height="640" loading="lazy"></div>
+          <figcaption>Tea Card component — default and hover</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ Prototype ============ -->
+    <section class="cs-section">
+      <div class="cs-section__inner">
+        <h2 class="cs-label" data-reveal><span>07</span>Prototype</h2>
+        <div class="cs-body" data-reveal>
+          <p>A fully linked Figma prototype with page navigation, 12 tea detail overlays, an auto-playing hero carousel and hover interactions on every clickable element.</p>
+        </div>
+      </div>
+
+      <ul class="cs-wide proto" data-reveal>
+        <li><strong>5</strong><span>Linked pages</span></li>
+        <li><strong>12</strong><span>Tea detail overlays</span></li>
+        <li><strong><em>Auto</em></strong><span>Playing hero carousel</span></li>
+        <li><strong><em>Hover</em></strong><span>On every clickable element</span></li>
+      </ul>
+
+      <div class="cs-wide figma-cta" data-reveal>
+        <p>Explore the full design file</p>
+        <a class="btn btn--big" href="https://www.figma.com/design/ZSOtbRu7O0GYMOzLf8b5pE/Ch%C3%A1-D%C3%A0o?node-id=0-1" target="_blank" rel="noopener">Open in Figma <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <!-- ============ Next ============ -->
+    <section class="cs-next">
+      <div class="wrap">
+        <p class="eyebrow" data-reveal>Next project</p>
+        <p class="cs-next__title" data-reveal>MyBayar Saman — UI/UX Redesign</p>
+        <div class="cs-next__row" data-reveal>
+          <a class="btn btn--accent" href="mybayar-saman.html" data-magnetic>View case study <span aria-hidden="true">→</span></a>
+          <a class="cs-back" href="index.html#work"><span aria-hidden="true">←</span> All work</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="footer">
+    <p class="footer__mark" aria-hidden="true" data-letters>Lim Jia Jun</p>
+    <div class="footer__bottom">
+      <p>© <span data-year>2026</span> Lim Jia Jun</p>
+      <p>Kuala Lumpur, Malaysia</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

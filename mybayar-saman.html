@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en" data-palette="ink">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MyBayar Saman — UI/UX Redesign · Lim Jia Jun</title>
+  <meta name="description" content="Case study: redesigning MyBayar PDRM, a Malaysian traffic summons app — by Lim Jia Jun.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23c8f135'/%3E%3C/svg%3E">
+  <script>
+    // Runs before first paint: enables JS-only styles.
+    document.documentElement.classList.add('js');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap">
+  <!-- The app's own typeface, used in the type specimen -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ Navigation ============ -->
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="index.html" aria-label="Lim Jia Jun, home"><em>Jjun</em>.</a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <a class="btn btn--small nav__cta" href="files/Resume-LimJiaJun.pdf" download>Resume <span aria-hidden="true">↓</span></a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <div class="menu" id="menu" inert>
+    <nav class="menu__links" aria-label="Mobile">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="files/Resume-LimJiaJun.pdf" download>Resume</a>
+    </nav>
+    <div class="menu__foot">
+      <a href="mailto:limjj-wm24@student.tarc.edu.my">limjj-wm24@student.tarc.edu.my</a>
+      <span>Kuala Lumpur, Malaysia</span>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ============ Intro ============ -->
+    <section class="cs-hero" id="top">
+      <div class="wrap">
+        <a class="cs-back" href="index.html#work" data-intro><span aria-hidden="true">←</span> All work</a>
+        <p class="eyebrow" data-intro>Case study · 01</p>
+        <h1 class="cs-title">
+          <span class="line"><span class="line__inner">MyBayar Saman</span></span>
+          <span class="line"><span class="line__inner"><em>UI/UX Redesign</em></span></span>
+        </h1>
+        <dl class="facts cs-meta" data-intro>
+          <div><dt>Project</dt><dd>Academic project</dd></div>
+          <div><dt>Role</dt><dd>UI/UX Designer</dd></div>
+          <div><dt>Tool</dt><dd>Figma</dd></div>
+          <div><dt>Platform</dt><dd>Mobile app</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <div class="cs-media project--mybayar">
+      <div class="project__media cs-cover">
+        <div class="devices">
+          <figure class="device" data-depth="0.6"><img src="images/mybayar/after-login.jpg" alt="Redesigned login: choose Malaysian, Company / Agency or Non-Malaysian" width="440" height="956"></figure>
+          <figure class="device device--main" data-depth="-0.3"><img src="images/mybayar/after-home.jpg" alt="Redesigned home: outstanding balance, payment of summons and other services" width="440" height="956"></figure>
+          <figure class="device" data-depth="0.9"><img src="images/mybayar/pay-success.jpg" alt="Payment successful screen with the paid summons details" width="440" height="956"></figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ Overview ============ -->
+    <section class="cs-section">
+      <div class="cs-section__inner">
+        <h2 class="cs-label" data-reveal><span>01</span>Overview</h2>
+        <div class="cs-body" data-reveal>
+          <p>MyBayar PDRM is a mobile app for managing traffic summons and related services. This redesign focused on making key tasks clearer, faster and easier to complete, from checking unpaid summons to making payments, viewing receipts and accessing supporting traffic services.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Challenge + before / after ============ -->
+    <section class="cs-section">
+      <div class="cs-section__inner">
+        <h2 class="cs-label" data-reveal><span>02</span>The Challenge</h2>
+        <div class="cs-body" data-reveal>
+          <p>The original experience contained many useful services, but important information could be difficult to scan and key actions were not always easy to find. Payment status, summons details and supporting services also needed clearer organisation. My goal was to simplify the experience while keeping it professional, trustworthy and suitable for a government service.</p>
+        </div>
+      </div>
+
+      <div class="cs-wide">
+        <p class="eyebrow ba-title" data-reveal>Before → After <span class="ba-hint ba-hint--hover">· Hover a screen to compare</span><span class="ba-hint ba-hint--touch">· Tap a screen to compare</span></p>
+        <!-- Personal details in the "before" screenshots are covered -->
+        <div class="ba-grid">
+          <figure class="ba">
+            <div class="ba__stage">
+              <div class="ba__img"><img src="images/mybayar/before-login.jpg" alt="Original login screen" width="589" height="1280" loading="lazy"><span class="ba__tag">Before</span></div>
+              <div class="ba__img ba__img--after"><img src="images/mybayar/after-login.jpg" alt="Redesigned login screen" width="440" height="956" loading="lazy"><span class="ba__tag ba__tag--after">After</span></div>
+              <span class="ba__line" aria-hidden="true"></span>
+            </div>
+            <figcaption>Login</figcaption>
+          </figure>
+          <figure class="ba">
+            <div class="ba__stage">
+              <div class="ba__img"><img src="images/mybayar/before-home.jpg" alt="Original home screen" width="589" height="1280" loading="lazy"><span class="ba__tag">Before</span></div>
+              <div class="ba__img ba__img--after"><img src="images/mybayar/after-home.jpg" alt="Redesigned home screen" width="440" height="956" loading="lazy"><span class="ba__tag ba__tag--after">After</span></div>
+              <span class="ba__line" aria-hidden="true"></span>
+            </div>
+            <figcaption>Home</figcaption>
+          </figure>
+          <figure class="ba">
+            <div class="ba__stage">
+              <div class="ba__img"><img src="images/mybayar/before-history.jpg" alt="Original transaction history screen" width="589" height="1280" loading="lazy"><span class="ba__tag">Before</span></div>
+              <div class="ba__img ba__img--after"><img src="images/mybayar/after-history.jpg" alt="Redesigned transaction history screen" width="440" height="956" loading="lazy"><span class="ba__tag ba__tag--after">After</span></div>
+              <span class="ba__line" aria-hidden="true"></span>
+            </div>
+            <figcaption>History</figcaption>
+          </figure>
+          <figure class="ba">
+            <div class="ba__stage">
+              <div class="ba__img"><img src="images/mybayar/before-account.jpg" alt="Original account screen" width="589" height="1279" loading="lazy"><span class="ba__tag">Before</span></div>
+              <div class="ba__img ba__img--after"><img src="images/mybayar/after-account.jpg" alt="Redesigned account screen" width="440" height="956" loading="lazy"><span class="ba__tag ba__tag--after">After</span></div>
+              <span class="ba__line" aria-hidden="true"></span>
+            </div>
+            <figcaption>Account</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Design direction ============ -->
+    <section class="cs-section">
+      <div class="cs-section__inner">
+        <h2 class="cs-label" data-reveal><span>03</span>Design Direction</h2>
+        <div class="cs-body">
+          <dl class="cs-defs" data-reveal>
+            <div><dt>Visual language</dt><dd>Clean government-service interface with rounded cards, clear hierarchy and simple visual cues.</dd></div>
+            <div><dt>Colour</dt><dd>Deep navy and police blue as the main colours, supported by light blue and neutral backgrounds, with green, orange and red for system states.</dd></div>
+            <div><dt>Typography</dt><dd>Strong headings, readable body text and clear differences between primary and supporting information.</dd></div>
+            <div><dt>Layout</dt><dd>Mobile-first card-based layout with consistent spacing, large touch targets and clearly separated sections.</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="cs-wide">
+        <figure class="moodboard" data-reveal>
+          <div class="shot" data-frame><img src="images/mybayar/moodboard.jpg" alt="Moodboard: deep navy and electric blue imagery with a palette of navy, blue and pale blue" width="1400" height="909" loading="lazy"></div>
+          <figcaption>Moodboard</figcaption>
+        </figure>
+
+        <ul class="swatches" style="--cols: 7" aria-label="Colour palette" data-reveal>
+          <li style="--c: #0b2f6b"><span class="swatch"></span><b>Deep navy</b><small>Main · #0B2F6B</small></li>
+          <li style="--c: #1447e6"><span class="swatch"></span><b>Police blue</b><small>Main · #1447E6</small></li>
+          <li style="--c: #aed1ff"><span class="swatch"></span><b>Light blue</b><small>Support · #AED1FF</small></li>
+          <li style="--c: #f2f4f9"><span class="swatch"></span><b>Neutral</b><small>Background · #F2F4F9</small></li>
+          <li style="--c: #38997b"><span class="swatch"></span><b>Green</b><small>Success · #38997B</small></li>
+          <li style="--c: #ca3500"><span class="swatch"></span><b>Orange</b><small>Warning · #CA3500</small></li>
+          <li style="--c: #c10007"><span class="swatch"></span><b>Red</b><small>Error · #C10007</small></li>
+        </ul>
+
+        <div class="specimen specimen--mybayar" data-reveal>
+          <div class="specimen__item">
+            <p class="specimen__sample specimen__sample--heading">Payment of Summons</p>
+            <p class="specimen__name">Inter Extra Bold · Headings</p>
+          </div>
+          <div class="specimen__item">
+            <p class="specimen__sample specimen__sample--text">Check unpaid summons, review status and make a payment.</p>
+            <p class="specimen__name">Inter Regular · Body text</p>
+          </div>
+          <div class="specimen__item">
+            <p class="specimen__sample specimen__sample--amount"><small>Outstanding Balance</small>RM300.00</p>
+            <p class="specimen__name">Primary vs supporting information</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Information architecture ============ -->
+    <section class="cs-section">
+      <div class="cs-section__inner">
+        <h2 class="cs-label" data-reveal><span>04</span>Information Architecture</h2>
+        <div class="cs-body" data-reveal>
+          <p>The app is organised around three main areas:</p>
+        </div>
+      </div>
+
+      <div class="cs-wide">
+        <ol class="ia-tabs" data-reveal>
+          <li><span class="ia-tabs__num">01</span><b>Home</b><span>Summons payment and traffic services</span></li>
+          <li><span class="ia-tabs__num">02</span><b>History</b><span>Transactions, receipts and accident documents</span></li>
+          <li><span class="ia-tabs__num">03</span><b>Account</b><span>Profile, settings, help and account management</span></li>
+        </ol>
+        <div class="ia-support" data-reveal>
+          <p>Supporting services include</p>
+          <ul class="tags"><li>Accident Documents</li><li>Change Driver Details</li><li>Summons Help</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Key features ============ -->
+    <section class="cs-section">
+      <div class="cs-section__inner">
+        <h2 class="cs-label" data-reveal><span>05</span>Key Features</h2>
+        <div class="cs-body"></div>
+      </div>
+
+      <article class="feature">
+        <div class="feature__text" data-reveal>
+          <h3 class="feature__title">Summons payment flow</h3>
+          <p>Users can check unpaid summons, review important details, choose a payment method and complete the payment in a clear step-by-step flow.</p>
+        </div>
+        <ol class="phones" style="--n: 4">
+          <li><figure class="phone-shot" data-frame><img src="images/mybayar/pay-select.jpg" alt="Pay Summons: an unpaid speeding summons selected" width="440" height="956" loading="lazy"></figure><span>Select summons</span></li>
+          <li><figure class="phone-shot" data-frame><img src="images/mybayar/pay-method-1.jpg" alt="Payment method: online banking, card or e-wallet" width="440" height="956" loading="lazy"></figure><span>Payment method</span></li>
+          <li><figure class="phone-shot" data-frame><img src="images/mybayar/pay-success.jpg" alt="Payment successful" width="440" height="956" loading="lazy"></figure><span>Payment successful</span></li>
+          <li><figure class="phone-shot" data-frame><img src="images/mybayar/pay-receipt.jpg" alt="Official payment receipt with share and download" width="440" height="956" loading="lazy"></figure><span>Receipt</span></li>
+        </ol>
+      </article>
+
+      <article class="feature">
+        <div class="feature__text" data-reveal>
+          <h3 class="feature__title">Transaction history and receipts</h3>
+          <p>Paid and refunded transactions are organised into easy-to-scan cards, with expandable details and downloadable receipts.</p>
+        </div>
+        <ol class="phones" style="--n: 3">
+          <li><figure class="phone-shot" data-frame><img src="images/mybayar/history-paid.jpg" alt="Transaction history filtered to paid transactions" width="440" height="956" loading="lazy"></figure><span>Paid</span></li>
+          <li><figure class="phone-shot" data-frame><img src="images/mybayar/history-refunded.jpg" alt="Transaction history filtered to refunded transactions" width="440" height="956" loading="lazy"></figure><span>Refunded</span></li>
+          <li><figure class="phone-shot" data-frame><img src="images/mybayar/history-receipt.jpg" alt="Payment receipt opened from history" width="440" height="956" loading="lazy"></figure><span>Receipt</span></li>
+        </ol>
+      </article>
+
+      <article class="feature">
+        <div class="feature__text" data-reveal>
+          <h3 class="feature__title">Accident documents</h3>
+          <p>Users can search for an accident report using its report number and access available report copies and road accident photos.</p>
+        </div>
+        <ol class="phones" style="--n: 4">
+          <li><figure class="phone-shot" data-frame><img src="images/mybayar/accident-search.jpg" alt="Accident document search form" width="440" height="956" loading="lazy"></figure><span>Search</span></li>
+          <li><figure class="phone-shot" data-frame><img src="images/mybayar/accident-result.jpg" alt="Accident report found and available, with View Documents" width="440" height="956" loading="lazy"></figure><span>Report found</span></li>
+          <li><figure class="phone-shot" data-frame><img src="images/mybayar/accident-copy.jpg" alt="Accident report copy with download" width="440" height="956" loading="lazy"></figure><span>Report copy</span></li>
+          <li><figure class="phone-shot" data-frame><img src="images/mybayar/accident-photos.jpg" alt="Road accident photos with download" width="440" height="956" loading="lazy"></figure><span>Road accident photos</span></li>
+        </ol>
+      </article>
+
+      <article class="feature">
+        <div class="feature__text" data-reveal>
+          <h3 class="feature__title">Supporting traffic services</h3>
+          <p>Change Driver Details and Summons Help provide dedicated flows for updating driver information or reporting issues with a summons.</p>
+        </div>
+        <ol class="phones" style="--n: 3">
+          <li><figure class="phone-shot" data-frame data-scroll-shot><img src="images/mybayar/driver-details.jpg" alt="Change driver details form" width="440" height="1533" loading="lazy"></figure><span>Change driver details</span></li>
+          <li><figure class="phone-shot" data-frame><img src="images/mybayar/driver-review.jpg" alt="Review details before submitting" width="440" height="956" loading="lazy"></figure><span>Review details</span></li>
+          <li><figure class="phone-shot" data-frame><img src="images/mybayar/summons-help-1.jpg" alt="Comments on traffic summons form" width="440" height="981" loading="lazy"></figure><span>Summons help</span></li>
+        </ol>
+      </article>
+
+      <article class="feature">
+        <div class="feature__text" data-reveal>
+          <h3 class="feature__title">Clear feedback states</h3>
+          <p>Success messages, validation, upload warnings and payment feedback help users understand what is happening throughout the app.</p>
+        </div>
+        <ol class="phones" style="--n: 3">
+          <li><figure class="phone-shot" data-frame><img src="images/mybayar/pay-success.jpg" alt="Payment successful state" width="440" height="956" loading="lazy"></figure><span>Success</span></li>
+          <li><figure class="phone-shot" data-frame><img src="images/mybayar/pay-failed.jpg" alt="Payment failed state with change payment method and try again" width="440" height="956" loading="lazy"></figure><span>Payment failed</span></li>
+          <li class="toast-cell">
+            <figure class="toast" data-frame><img src="images/mybayar/upload-toast.jpg" alt="Warning: Upload the new driver's MyKad before continuing." width="412" height="72" loading="lazy"></figure>
+            <span>Upload warning</span>
+          </li>
+        </ol>
+      </article>
+    </section>
+
+    <!-- ============ Prototype ============ -->
+    <section class="cs-section">
+      <div class="cs-section__inner">
+        <h2 class="cs-label" data-reveal><span>06</span>Prototype</h2>
+        <div class="cs-body" data-reveal>
+          <p>An interactive Figma prototype covering the complete app experience, including payments, transaction history and account management.</p>
+        </div>
+      </div>
+
+      <div class="cs-wide">
+        <!-- Videos play while on screen; with reduced motion they keep their controls -->
+        <ol class="phones" style="--n: 4">
+          <li><figure class="phone-video" data-frame><video src="video/mybayar-login.mp4" muted loop playsinline preload="metadata" controls data-autoplay aria-label="Prototype recording: switching language, login help and signing in"></video></figure><span>Login</span></li>
+          <li><figure class="phone-video" data-frame><video src="video/mybayar-pay.mp4" muted loop playsinline preload="metadata" controls data-autoplay aria-label="Prototype recording: paying a summons"></video></figure><span>Pay summons</span></li>
+          <li><figure class="phone-video" data-frame><video src="video/mybayar-history.mp4" muted loop playsinline preload="metadata" controls data-autoplay aria-label="Prototype recording: browsing transaction history"></video></figure><span>Transaction history</span></li>
+          <li><figure class="phone-video" data-frame><video src="video/mybayar-account.mp4" muted loop playsinline preload="metadata" controls data-autoplay aria-label="Prototype recording: account, profile information, language and support pages"></video></figure><span>Account</span></li>
+        </ol>
+
+        <div class="figma-cta" data-reveal>
+          <p>Explore the full design file</p>
+          <a class="btn btn--big" href="https://www.figma.com/design/T6mRVawbXCmjwrWiDVcnao/Final?node-id=402-8796" target="_blank" rel="noopener">Open in Figma <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Next ============ -->
+    <section class="cs-next">
+      <div class="wrap">
+        <p class="eyebrow" data-reveal>Next project</p>
+        <p class="cs-next__title" data-reveal>Chá Dào — The Way of Tea</p>
+        <div class="cs-next__row" data-reveal>
+          <a class="btn btn--accent" href="cha-dao.html" data-magnetic>View case study <span aria-hidden="true">→</span></a>
+          <a class="cs-back" href="index.html#work"><span aria-hidden="true">←</span> All work</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="footer">
+    <p class="footer__mark" aria-hidden="true" data-letters>Lim Jia Jun</p>
+    <div class="footer__bottom">
+      <p>© <span data-year>2026</span> Lim Jia Jun</p>
+      <p>Kuala Lumpur, Malaysia</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
