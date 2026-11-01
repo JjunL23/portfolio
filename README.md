@@ -12,7 +12,7 @@ images/         网站用的图：portrait.jpg 是 About 的照片，images/cha-
 video/          MyBayar 原型录影的压缩版（Login、Pay summons、Transaction history、Account）
 mybayar/        你放的 MyBayar 原图和原影片，网站不直接用
 tea/            Chá Dào 宣传影片：cha-dao-promo-web.mp4 是网站用的压缩版，cha-dao-promo.mp4 是你的原档
-files/          放简历 PDF（Resume-LimJiaJun.pdf）
+files/          简历 PDF（Resume-LimJiaJun.pdf），网站上所有 Resume 按钮都指向它；换新简历就用同名文件覆盖
 ```
 
 ## 怎么打开
@@ -35,7 +35,6 @@ files/          放简历 PDF（Resume-LimJiaJun.pdf）
 
 ## 还没完成的
 
-- **简历：** 把新的 PDF 放到 `files/Resume-LimJiaJun.pdf`。网站上 3 个「Resume / Download resume」按钮都指向这个文件，放进去之前点了会找不到。
 - **案例详情页：** 两个都完成了（`mybayar-saman.html`、`cha-dao.html`），首页卡片整张都能点进去。
 - **影片：** 网站已改用压缩版 `tea/cha-dao-promo-web.mp4`（3.6 MB，原档 12.1 MB，画质几乎一样、去掉了声音）。原档 `tea/cha-dao-promo.mp4` 网站没有用到，上线前可以移出这个文件夹，免得一起上传。
 - **LinkedIn / Behance：** 做好之后再加到 Contact 区。
@@ -79,10 +78,18 @@ About 的照片是 `images/portrait.jpg`（从你的 `internphoto.png` 裁成卡
 
 ## 上线
 
-整个文件夹直接拖到 [Netlify Drop](https://app.netlify.com/drop) 就能得到网址；也可以用 Vercel 或 GitHub Pages。
+网站放在 GitHub Pages：**https://jjunl23.github.io/portfolio/**（repo：https://github.com/JjunL23/portfolio）
 
-**上传前先把这些移出 `pf` 文件夹：**
+改了文件之后，在 `F:\pf` 里运行这三行就会更新网站（1–2 分钟后生效）：
 
-- `mybayar/` — 里面的 before 原图**没有遮 MyKad 号码和车牌**，一起上传的话别人可以直接打开。网站用的是 `images/mybayar/` 和 `video/` 里处理过的版本。
+```bash
+git add -A
+git commit -m "说明改了什么"
+git push
+```
+
+**下面这些不会被上传**（写在 `.gitignore` 里），留在电脑上就好：
+
+- `mybayar/` — 里面的 before 原图**没有遮 MyKad 号码和车牌**，绝对不要从 `.gitignore` 拿掉。网站用的是 `images/mybayar/` 和 `video/` 里处理过的版本。
 - `tea/cha-dao-promo.mp4` — 12 MB 的原档，网站用不到。
 - `internphoto.png` — 照片原档（1.9 MB），网站用的是 `images/portrait.jpg`。
