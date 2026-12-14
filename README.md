@@ -1,10 +1,14 @@
-# Lim Jia Jun — UI/UX & Web Design Portfolio
+# Lim Jia Jun — Multimedia Designer Portfolio
 
 **Live site: https://jjunl23.github.io/portfolio/**
 
-I'm a Multimedia Design student at TAR UMT in Kuala Lumpur, looking for a UI/UX or web design internship.
+I'm a Multimedia Design student at TAR UMT in Kuala Lumpur, looking for an internship in design, video editing or multimedia.
 
-## Projects
+## Poster
+
+Ocean infographic, Save Our Forest, Anxiety infographic and an illustrated A–Z alphabet, made in Photoshop. [See the posters](https://jjunl23.github.io/portfolio/#posters)
+
+## UI/UX
 
 ### [MyBayar Saman — UI/UX Redesign](https://jjunl23.github.io/portfolio/mybayar-saman.html)
 
@@ -17,6 +21,13 @@ A redesign of a Malaysian traffic summons payment app, focusing on clearer infor
 *Personal project · Web design · Figma*
 
 A five-page website introducing Chinese tea culture, combining traditional Eastern aesthetics with modern web design.
+
+## Video
+
+- **Final Project** — team project; photographer and rough cut
+- **Project 1** and **Project 2** — video editing assignments
+
+[Watch the videos](https://jjunl23.github.io/portfolio/#video)
 
 ## Contact
 

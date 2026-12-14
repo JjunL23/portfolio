@@ -84,6 +84,39 @@
     }, { threshold: 0.25 }).observe(video);
   });
 
+  /* ---------- Poster viewer ---------- */
+  const lightbox = document.getElementById('lightbox');
+  if (lightbox) {
+    const img = lightbox.querySelector('.lightbox__img');
+    const caption = lightbox.querySelector('.lightbox__caption');
+    document.querySelectorAll('.poster__open').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        img.src = btn.dataset.full;
+        img.alt = btn.querySelector('img').alt;
+        caption.textContent = btn.dataset.caption;
+        lightbox.showModal();
+      });
+    });
+    lightbox.querySelector('.lightbox__close').addEventListener('click', () => lightbox.close());
+    // Clicking the dark area around the poster closes it too
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.close(); });
+  }
+
+  /* ---------- YouTube: swap the thumbnail for the player on click ---------- */
+  document.querySelectorAll('.yt[data-yt]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const iframe = document.createElement('iframe');
+      iframe.src = `https://www.youtube-nocookie.com/embed/${btn.dataset.yt}?autoplay=1&rel=0`;
+      iframe.title = btn.getAttribute('aria-label').replace(/^Play /, '');
+      iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      iframe.allowFullscreen = true;
+      const frame = document.createElement('div');
+      frame.className = 'yt';
+      frame.append(iframe);
+      btn.replaceWith(frame);
+    }, { once: true });
+  });
+
   /* ---------- Text splitting (words / letters) ---------- */
   const split = (el, unit) => {
     const parts = unit === 'char' ? [...el.textContent.trim()] : el.textContent.trim().split(/\s+/);
