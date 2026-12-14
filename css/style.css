@@ -1320,11 +1320,17 @@ main:focus {
 
 .facts {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
   gap: 1.5rem 2rem;
   margin: 0;
   padding: clamp(24px, 3vw, 32px) 0 0;
   border-top: 1px solid var(--line);
+}
+
+/* Four facts sit in a tidy 2 × 2 */
+@media (min-width: 480px) {
+  .facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .facts dt {
