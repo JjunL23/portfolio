@@ -29,6 +29,10 @@ A five-page website introducing Chinese tea culture, combining traditional Easte
 
 [Watch the videos](https://jjunl23.github.io/portfolio/#video)
 
+## Photography
+
+Portrait and product photography. [See the photos](https://jjunl23.github.io/portfolio/#photography)
+
 ## Contact
 
 limjj-wm24@student.tarc.edu.my · [Resume (PDF)](https://jjunl23.github.io/portfolio/files/Resume-LimJiaJun.pdf)

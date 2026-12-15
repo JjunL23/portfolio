@@ -115,11 +115,12 @@
           <p class="eyebrow" data-reveal>(01) — Selected work</p>
           <h2 class="section-title" data-reveal>Selected <em>work</em></h2>
           <div class="section-intro" data-reveal>
-            <p>Posters, interface design and video editing.</p>
+            <p>Posters, interface design, video editing and photography.</p>
             <nav class="work-nav" aria-label="Work categories">
               <a href="#posters">Poster</a>
               <a href="#uiux">UI/UX</a>
               <a href="#video">Video</a>
+              <a href="#photography">Photography</a>
             </nav>
           </div>
         </div>
@@ -247,11 +248,58 @@
             </li>
           </ul>
         </section>
+
+        <!-- Photography -->
+        <section class="work-cat" id="photography" aria-labelledby="photography-title">
+          <header class="work-cat__head" data-reveal>
+            <span class="work-cat__num">D</span>
+            <h3 class="work-cat__title" id="photography-title">Photography</h3>
+            <span class="work-cat__count">7 photos</span>
+          </header>
+          <ul class="posters photos">
+            <li class="poster" style="--ar: 1200 / 1800">
+              <button class="poster__open" type="button" data-full="images/photos/portrait-gems.jpg" data-caption="Portrait photography">
+                <img src="images/photos/portrait-gems.jpg" alt="Studio portrait on a purple background, with small gems on the face, hair and hands" width="1200" height="1800" loading="lazy">
+              </button>
+            </li>
+            <li class="poster" style="--ar: 1200 / 1800">
+              <button class="poster__open" type="button" data-full="images/photos/portrait-red-pepper-1.jpg" data-caption="Portrait photography">
+                <img src="images/photos/portrait-red-pepper-1.jpg" alt="Portrait with a red bell pepper covered in googly eyes held up beside the head" width="1200" height="1800" loading="lazy">
+              </button>
+            </li>
+            <li class="poster" style="--ar: 1200 / 1800">
+              <button class="poster__open" type="button" data-full="images/photos/portrait-red-pepper-2.jpg" data-caption="Portrait photography">
+                <img src="images/photos/portrait-red-pepper-2.jpg" alt="Portrait looking up, with a red bell pepper covered in googly eyes held towards the camera" width="1200" height="1800" loading="lazy">
+              </button>
+            </li>
+            <li class="poster" style="--ar: 1200 / 1800">
+              <button class="poster__open" type="button" data-full="images/photos/portrait-reach.jpg" data-caption="Portrait photography">
+                <img src="images/photos/portrait-reach.jpg" alt="Dark, low-angle portrait with a hand reaching towards the camera" width="1200" height="1800" loading="lazy">
+              </button>
+            </li>
+            <li class="photos__break" aria-hidden="true"></li>
+            <li class="poster" style="--ar: 1800 / 1200">
+              <button class="poster__open" type="button" data-full="images/photos/blueberries.jpg" data-caption="Product photography">
+                <img src="images/photos/blueberries.jpg" alt="Blueberries piled in a cut-glass bowl, with water droplets in the air" width="1800" height="1200" loading="lazy">
+              </button>
+            </li>
+            <li class="poster" style="--ar: 1200 / 1800">
+              <button class="poster__open" type="button" data-full="images/photos/perfume.jpg" data-caption="Product photography">
+                <img src="images/photos/perfume.jpg" alt="Green glass perfume bottle with a black ribbon and a gold bracelet, on a black background" width="1200" height="1800" loading="lazy">
+              </button>
+            </li>
+            <li class="poster" style="--ar: 1800 / 1200">
+              <button class="poster__open" type="button" data-full="images/photos/pocket-watch.jpg" data-caption="Product photography">
+                <img src="images/photos/pocket-watch.jpg" alt="Silver pocket watch decorated with crystals and a snowflake charm" width="1800" height="1200" loading="lazy">
+              </button>
+            </li>
+          </ul>
+        </section>
       </div>
     </section>
 
     <!-- Poster viewer -->
-    <dialog class="lightbox" id="lightbox" aria-label="Poster">
+    <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
       <button class="lightbox__close" type="button" aria-label="Close">×</button>
       <figure class="lightbox__figure">
         <img class="lightbox__img" src="" alt="">

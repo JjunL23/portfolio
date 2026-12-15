@@ -1065,6 +1065,34 @@ main:focus {
   }
 }
 
+/* Photography: portraits in one row, products in the next */
+.photos {
+  gap: clamp(10px, 1.4vw, 20px);
+}
+
+.photos__break {
+  flex-basis: 100%;
+  height: 0;
+}
+
+@media (max-width: 599px) {
+  /* Portraits two by two; products full width */
+  .photos .poster:nth-child(-n + 4) {
+    flex: 1 1 40%;
+  }
+
+  .photos__break {
+    display: none;
+  }
+}
+
+@media (min-width: 600px) {
+  /* The break is its own empty row, so the row gap counts twice */
+  .photos {
+    row-gap: clamp(5px, 0.7vw, 10px);
+  }
+}
+
 .poster__open {
   display: block;
   width: 100%;
