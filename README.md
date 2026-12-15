@@ -6,7 +6,7 @@ I'm a Multimedia Design student at TAR UMT in Kuala Lumpur, looking for an inter
 
 ## Poster
 
-Ocean infographic, Save Our Forest, Anxiety infographic and an illustrated A–Z alphabet, made in Photoshop. [See the posters](https://jjunl23.github.io/portfolio/#posters)
+Ocean infographic, Save Our Forest, Anxiety infographic and an illustrated A–Z alphabet, made in Photoshop, plus a red packet design. [See the posters](https://jjunl23.github.io/portfolio/#posters)
 
 ## UI/UX
 

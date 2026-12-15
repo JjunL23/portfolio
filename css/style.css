@@ -1053,15 +1053,15 @@ main:focus {
     flex: calc(var(--ar)) 1 0;
   }
 
+  /* Two landscape pieces on top, three portrait posters below */
   .posters__break {
     display: block;
     flex-basis: 100%;
   }
-}
 
-@media (min-width: 1280px) {
-  .posters__break {
-    display: none;
+  /* The break is its own empty row, so the row gap counts twice */
+  .posters {
+    row-gap: clamp(10px, 1.25vw, 16px);
   }
 }
 
